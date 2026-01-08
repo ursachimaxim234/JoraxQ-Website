@@ -1,0 +1,72 @@
+/* Reset simplu */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Press Start 2P', cursive; /* font Minecraft */
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg, #1f1c2c, #928dab, #1c2833, #4b0082);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #fff;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.container {
+  text-align: center;
+  background-color: rgba(0,0,0,0.7);
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px #ffcc00;
+  max-width: 500px;
+}
+
+h1 {
+  font-size: 2.5em;
+  color: #ffcc00;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px #000;
+}
+
+.subtitle {
+  font-size: 1.2em;
+  margin-bottom: 30px;
+  color: #00ffff;
+  text-shadow: 1px 1px #000;
+}
+
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 15px 30px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  font-size: 1em;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #000;
+}
+
+.youtube { background-color: #ff0000; }
+.discord { background-color: #7289da; }
+.instagram { background-color: #e1306c; }
+.tiktok { background-color: #010101; }
+
+.btn:hover {
+  transform: scale(1.1) rotate(-2deg);
+  box-shadow: 0 0 20px #fff, 0 0 30px #ffcc00;
+}
+
+footer {
+  margin-top: 30px;
+  font-size: 0.8em;
+  color: #ccc;
+}
